@@ -1,2 +1,2 @@
 def bugfix():
-    return "bugfix"
+    return "123"
